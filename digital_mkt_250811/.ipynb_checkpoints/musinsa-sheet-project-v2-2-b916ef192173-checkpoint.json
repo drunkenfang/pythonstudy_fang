@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "musinsa-sheet-project-v2-2",
+  "private_key_id": "b916ef192173dda42ea2fbcb1652f5d306a16399",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCsvIJYSMc5Y4Ff\n5TklEX83nH8IRzFanb/WbCv6vsuFYa3WlZhOHNtDylfKN+dcaAZ0X7Kbj1fwFAzd\nO4IxZ+rRYCFCE+pvYTcXkaQ6QJd3hrYUawjqxKNuAr3pt2jt+lFFO1s9ER7c/HIg\nbpvpaQQ7/JQ1XVKzJOoqqyB6296Z0+R6ErQnkXTXjn1VIQ8JlgjR6CUnhfnhyIn9\nur/CiPJJ3ZimfzNn1kqXIjKah22eG8fFIieb5TmFftjwkUAwMqF852OYYRFW4MiN\n6jHgD56SVn+c+MM4aCGMoSMsW3P5W9+DUVToaEEQp/q/4yCwBj0PENS5ZN0kqaeA\neWqEKTP3AgMBAAECggEAA6CrMBrJ1vezANuPLqsbu9mVMAxRX1t5aucMqWXBCm+5\ntzb0YuI87JiJmB1CcPCyVKv/KUCCZ+/+hoA4b2cvnu62OW1c+rJ/oLFrUdncvyLc\nx2L+u0dz6Ic1i9H76dDcTL2UC0fvw6j9kJbMvsMjgUsAUHqW67I2b2ehSqiRbTOQ\nFm0Z/e4/Jk8YGsoY6HiBHC/ohdwW1NJxG2eR+vUJqbJlzZvJsIZloWQKfeRuMmjW\nE7J8sQPXTo7bFhFPt8jdSX02Wg/rko+QBqxcPWQb/iW7kuC0yXy0QcIFQl8zpUpl\ndy3sCelBKiTv/seXk4SX9dYVeMNApDdpYf52V+UrYQKBgQDv1lrdme3OaPNMPIAi\nWVa5nwUTzFutIfYMlW2BQA3Y2Le7t/VrR5S+DSsk6N6E9aTNnNbSbfbDzGE47xGV\n36BIcnPUeIdwhxKtHLw3VWNPGjA9L/arf3fdAWSrGOTLwlAyqWidolowljOLHlhM\nYlIx7qz/Jx+trQsi5JiqGNausQKBgQC4YIlSbJxRsrMMCqQUsnbwlNglzCPowlA9\nc5V3FH0Xkb+3mzk/6izvl9ou4GwxmbPVSrk/0eK+b/ylGqiwADwXgKfLBx+SFxSd\n2OWEKsFhlnTtjr8SC16tHWG6Z9KJ3gFN8gRjumATsK+uvPYWAOpEVcOhNaF9r8gi\nA8HvyHnHJwKBgQC9L2kdxH5Bg6fnSxIIBlDSuw1WQK1QNKnR400t10kU9F56RPHi\nXeSGxfxycP6WAu6tAjqyYut0J5PJRUup3WyhuSaFQ04TBXlF9JTDUSe1DgNfQKZj\nQXlba+3syQYxdGWukNNlBNv/13txEc608hnEKXFtE395kDZon8mM42r1AQKBgQCn\nrVuVcyLihcKhU9gO3pKejq7YCQQrPPQePsySJDbzRWB2iRsSjlRZfN82vHCI10Cd\n3DwG10j/afb46/q3PS9pLF7snEjQ4l6kgsmQXhXKOzuRg70umtp6U3s6PAtTyGul\nSFFHpQqVPZ04K68dKa3jgZ/NL2nzVPaMQKCSAd8GBwKBgBSza4o1eAeK33LDq0lr\nfjKAWkcikYUV4w5u+AODvaYULzO2u8CYp2Nw+Sn9Sj2XVeGSvIJiodx1d1N2x1QE\nSwjNZKEnk5FleL47iWIo6xWSrlQ/AOWPyvD8HnVgVAi6rVrSXJ+2iVv5/cbyU1TS\nZ6KCWvyro+jOqRPsJhnUO+lm\n-----END PRIVATE KEY-----\n",
+  "client_email": "sheet-access-account-503@musinsa-sheet-project-v2-2.iam.gserviceaccount.com",
+  "client_id": "109924083016296865738",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sheet-access-account-503%40musinsa-sheet-project-v2-2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

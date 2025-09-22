@@ -1,0 +1,33 @@
+id,title,price_gbp,stock,rating,category,product_url
+1,"Sharp Objects",47.82,20,4,"Sharp Objects",https://books.toscrape.com/catalogue/sharp-objects_997/index.html
+2,"In a Dark, Dark Wood",19.63,18,1,"In a Dark, Dark Wood",https://books.toscrape.com/catalogue/in-a-dark-dark-wood_963/index.html
+3,"The Past Never Ends",56.50,16,4,"The Past Never Ends",https://books.toscrape.com/catalogue/the-past-never-ends_942/index.html
+4,"A Murder in Time",16.64,16,1,"A Murder in Time",https://books.toscrape.com/catalogue/a-murder-in-time_877/index.html
+5,"The Murder of Roger Ackroyd (Hercule Poirot #4)",44.10,15,4,"The Murder of Roger Ackroyd (Hercule Poirot #4)",https://books.toscrape.com/catalogue/the-murder-of-roger-ackroyd-hercule-poirot-4_852/index.html
+6,"The Last Mile (Amos Decker #2)",54.21,14,2,"The Last Mile (Amos Decker #2)",https://books.toscrape.com/catalogue/the-last-mile-amos-decker-2_754/index.html
+7,"That Darkness (Gardiner and Renner #1)",13.92,14,1,"That Darkness (Gardiner and Renner #1)",https://books.toscrape.com/catalogue/that-darkness-gardiner-and-renner-1_743/index.html
+8,"Tastes Like Fear (DI Marnie Rome #3)",10.69,14,1,"Tastes Like Fear (DI Marnie Rome #3)",https://books.toscrape.com/catalogue/tastes-like-fear-di-marnie-rome-3_742/index.html
+9,"A Time of Torment (Charlie Parker #14)",48.35,14,5,"A Time of Torment (Charlie Parker #14)",https://books.toscrape.com/catalogue/a-time-of-torment-charlie-parker-14_657/index.html
+10,"A Study in Scarlet (Sherlock Holmes #1)",16.73,14,2,"A Study in Scarlet (Sherlock Holmes #1)",https://books.toscrape.com/catalogue/a-study-in-scarlet-sherlock-holmes-1_656/index.html
+11,"Poisonous (Max Revere Novels #3)",26.80,12,3,"Poisonous (Max Revere Novels #3)",https://books.toscrape.com/catalogue/poisonous-max-revere-novels-3_627/index.html
+12,"Murder at the 42nd Street Library (Raymond Ambler #1)",54.36,12,4,"Murder at the 42nd Street Library (Raymond Ambler #1)",https://books.toscrape.com/catalogue/murder-at-the-42nd-street-library-raymond-ambler-1_624/index.html
+13,"Most Wanted",35.28,12,3,"Most Wanted",https://books.toscrape.com/catalogue/most-wanted_623/index.html
+14,"Hide Away (Eve Duncan #20)",11.84,12,1,"Hide Away (Eve Duncan #20)",https://books.toscrape.com/catalogue/hide-away-eve-duncan-20_620/index.html
+15,"Boar Island (Anna Pigeon #19)",59.48,12,3,"Boar Island (Anna Pigeon #19)",https://books.toscrape.com/catalogue/boar-island-anna-pigeon-19_613/index.html
+16,"The Widow",27.26,11,2,"The Widow",https://books.toscrape.com/catalogue/the-widow_609/index.html
+17,"Playing with Fire",13.71,11,3,"Playing with Fire",https://books.toscrape.com/catalogue/playing-with-fire_602/index.html
+18,"What Happened on Beale Street (Secrets of the South Mysteries #2)",25.37,7,5,"What Happened on Beale Street (Secrets of the South Mysteries #2)",https://books.toscrape.com/catalogue/what-happened-on-beale-street-secrets-of-the-south-mysteries-2_506/index.html
+19,"The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)",52.30,7,5,"The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)",https://books.toscrape.com/catalogue/the-bachelor-girls-guide-to-murder-herringford-and-watts-mysteries-1_491/index.html
+20,"Delivering the Truth (Quaker Midwife Mystery #1)",20.89,7,4,"Delivering the Truth (Quaker Midwife Mystery #1)",https://books.toscrape.com/catalogue/delivering-the-truth-quaker-midwife-mystery-1_464/index.html
+21,"The Mysterious Affair at Styles (Hercule Poirot #1)",24.80,6,4,"The Mysterious Affair at Styles (Hercule Poirot #1)",https://books.toscrape.com/catalogue/the-mysterious-affair-at-styles-hercule-poirot-1_452/index.html
+22,"In the Woods (Dublin Murder Squad #1)",38.38,6,2,"In the Woods (Dublin Murder Squad #1)",https://books.toscrape.com/catalogue/in-the-woods-dublin-murder-squad-1_433/index.html
+23,"The Silkworm (Cormoran Strike #2)",23.05,3,5,"The Silkworm (Cormoran Strike #2)",https://books.toscrape.com/catalogue/the-silkworm-cormoran-strike-2_280/index.html
+24,"The Exiled",43.45,3,3,"The Exiled",https://books.toscrape.com/catalogue/the-exiled_247/index.html
+25,"The Cuckoo's Calling (Cormoran Strike #1)",19.21,3,1,"The Cuckoo's Calling (Cormoran Strike #1)",https://books.toscrape.com/catalogue/the-cuckoos-calling-cormoran-strike-1_239/index.html
+26,"Extreme Prey (Lucas Davenport #26)",25.40,3,3,"Extreme Prey (Lucas Davenport #26)",https://books.toscrape.com/catalogue/extreme-prey-lucas-davenport-26_154/index.html
+27,"Career of Evil (Cormoran Strike #3)",24.72,3,2,"Career of Evil (Cormoran Strike #3)",https://books.toscrape.com/catalogue/career-of-evil-cormoran-strike-3_137/index.html
+28,"The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1)",57.70,1,4,"The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1)",https://books.toscrape.com/catalogue/the-no-1-ladies-detective-agency-no-1-ladies-detective-agency-1_76/index.html
+29,"The Girl You Lost",12.29,1,5,"The Girl You Lost",https://books.toscrape.com/catalogue/the-girl-you-lost_66/index.html
+30,"The Girl In The Ice (DCI Erika Foster #1)",15.85,1,3,"The Girl In The Ice (DCI Erika Foster #1)",https://books.toscrape.com/catalogue/the-girl-in-the-ice-dci-erika-foster-1_65/index.html
+31,"Blood Defense (Samantha Brinkman #1)",20.30,1,3,"Blood Defense (Samantha Brinkman #1)",https://books.toscrape.com/catalogue/blood-defense-samantha-brinkman-1_8/index.html
+32,"1st to Die (Women's Murder Club #1)",53.98,1,1,"1st to Die (Women's Murder Club #1)",https://books.toscrape.com/catalogue/1st-to-die-womens-murder-club-1_2/index.html

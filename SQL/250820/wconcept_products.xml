@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+xmlns:html="http://www.w3.org/TR/REC-html40">
+<Worksheet ss:Name="Table1">
+	<Table>
+		<Column ss:Index="1" ss:AutoFitWidth="0" ss:Width="110"/>
+		<Column ss:Index="2" ss:AutoFitWidth="0" ss:Width="110"/>
+		<Column ss:Index="3" ss:AutoFitWidth="0" ss:Width="110"/>
+		<Row>
+			<Cell><Data ss:Type="String">category</Data></Cell>
+			<Cell><Data ss:Type="String">brand</Data></Cell>
+			<Cell><Data ss:Type="String">name</Data></Cell>
+			<Cell><Data ss:Type="String">rate_average</Data></Cell>
+			<Cell><Data ss:Type="String">review_count</Data></Cell>
+		</Row>
+
+		<Row>
+			<Cell><Data ss:Type="String">기타패브릭</Data></Cell>
+			<Cell><Data ss:Type="String">데코뷰</Data></Cell>
+			<Cell><Data ss:Type="String">호텔식 모던 슬리퍼</Data></Cell>
+			<Cell><Data ss:Type="Number">4.8</Data></Cell>
+			<Cell><Data ss:Type="Number">98</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">기타패브릭</Data></Cell>
+			<Cell><Data ss:Type="String">인 데오 스페라무스</Data></Cell>
+			<Cell><Data ss:Type="String">자가드 꽃 파우치 (7color)</Data></Cell>
+			<Cell><Data ss:Type="Number">5</Data></Cell>
+			<Cell><Data ss:Type="Number">99</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">기타패브릭</Data></Cell>
+			<Cell><Data ss:Type="String">마틸라</Data></Cell>
+			<Cell><Data ss:Type="String">선물용 보관용 모던 이불가방</Data></Cell>
+			<Cell><Data ss:Type="Number">4.9</Data></Cell>
+			<Cell><Data ss:Type="Number">99</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">기타패브릭</Data></Cell>
+			<Cell><Data ss:Type="String">데코뷰</Data></Cell>
+			<Cell><Data ss:Type="String">카푸치노 체크 토퍼형 쇼파패드</Data></Cell>
+			<Cell><Data ss:Type="Number">4.8</Data></Cell>
+			<Cell><Data ss:Type="Number">125</Data></Cell>
+		</Row>
+		<Row>
+			<Cell><Data ss:Type="String">기타패브릭</Data></Cell>
+			<Cell><Data ss:Type="String">레이지지</Data></Cell>
+			<Cell><Data ss:Type="String">[NEW핑크출시] Stay Open Toe Room Shoes 6color</Data></Cell>
+			<Cell><Data ss:Type="Number">5</Data></Cell>
+			<Cell><Data ss:Type="Number">183</Data></Cell>
+		</Row>	</Table>
+</Worksheet>
+</Workbook>
